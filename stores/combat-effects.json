@@ -2,7 +2,7 @@
     {
     "name": "🎁 Christmas Specials",
     "limited": true,
-    "disabled": true,
+    "disabled": false,
     "packages": {
       "7193938": {
         "type": "pack",
